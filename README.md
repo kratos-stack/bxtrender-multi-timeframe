@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Pine Script](https://img.shields.io/badge/Pine%20Script-v5-blue.svg)](https://www.tradingview.com/pine-script-docs/)
-[![GitHub Issues](https://img.shields.io/github/issues/kratos-stack/b-xtrender-multi-timeframe)](https://github.com/kratos-stack/b-xtrender-multi-timeframe/issues)
+[![GitHub Issues](https://img.shields.io/github/issues/kratos-stack/bxtrender-multi-timeframe)](https://github.com/kratos-stack/bxtrender-multi-timeframe/issues)
 
 An enhanced B-Xtrender indicator with multi-timeframe analysis capabilities for TradingView. Based on the original algorithm by Bharat Jhunjhunwala (IFTA Journal) and TradingView implementation by @Puppytherapy, enhanced with multi-timeframe functionality.
 
@@ -103,8 +103,8 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 ## 📞 Support
 
-- 🐛 [Report Issues](https://github.com/kratos-stack/b-xtrender-multi-timeframe/issues)
-- 💡 [Request Features](https://github.com/kratos-stack/b-xtrender-multi-timeframe/issues/new?template=feature_request.md)
+- 🐛 [Report Issues](https://github.com/kratos-stack/bxtrender-multi-timeframe/issues)
+- 💡 [Request Features](https://github.com/kratos-stack/bxtrender-multi-timeframe/issues/new?template=feature_request.md)
 - 📧 Contact: [Open an issue for support]
 
 ## ⭐ Show Your Support
